@@ -1,0 +1,7 @@
+psxdata
+pandas
+numpy
+ta
+streamlit
+plotly
+feedparser
